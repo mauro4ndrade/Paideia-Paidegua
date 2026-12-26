@@ -12,6 +12,7 @@ configuration:
     - private
     - templates
     - .obsidian
+    - "Rascunhos secretos"
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
